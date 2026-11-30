@@ -8,6 +8,19 @@ University of Milano-Bicocca, 2025-2027.
 
 The python programming language and its library ecosystem are essential tools in modern science. This class provides an advanced overview of python and its main functionalities, focusing in particular on its applications to computational physics. Targeted topics include: array vectorization with numpy, pretty plotting with matplotlib, scientific recipes with scipy, just-in-time compilation with numba, module packaging, and unit testing. I will also introduce other essential computational tools, notably Mathematica for symbolic manipulation and git for version control. The format will be highly interactive and tailored to the research interests of the participants.
 
+## Disclaimer: before we even start...
+
+*Students*: My professor is so old-fashioned! Why should I bother learning how to code? We're not coding ourselves anymore. Things are automated now. If I want to make a plot, I can describe what I want to GPT/Claude/Gemini in plain English, and I'll get the plot I want. I don't need to know the programming language underneath.
+
+Let me be straight: this is very true. Much like I don't know how the chip in my laptop moves electrons around (but I trust that it does calculations correctly), we're almost at the point where we don't need to know how to code (and we can almost trust that the final plot is right).
+
+*But*, to solve your problem with software, you do need to know what software can or cannot do. This is why I still teach coding. For instance, I don't remember how to divide big numbers by hand, so I use a calculator (and that's fine!). But I've done divisions before, and I understand what the result is, what a remainder is, etc. Similarly, an AI can take care of the coding syntax (and that's fine!) but I do want to understand what it spits out. 
+
+The point of a coding class in 2026 is to get you to understand and experience what software can or cannot do for you. The exercises in this class are designed with this in mind. Of course, an AI can do them (probably better than you and me), but that's not the goal here.
+
+Tomorrow, you'll generate software with prompts (that's fine!), but today write your own software (perhaps for the last time!).
+
+
 ## Lectures
 
 1. [**Introduction: python**](lectures/L01_python.ipynb). Why python. Basics. Datatypes. Control flow. Functions. Classes. Modules. Exceptions. File I/O. 
@@ -32,18 +45,17 @@ Each lecture has some exercises at the end.
 
 ### Textbooks
 
-There are infinitely many textbooks on scientific computing. Here are three that I think are particularly useful.
+There are infinitely many textbooks on scientific computing, and even more online tutorials, coding bootcamps, etc etc. But here are three resources that I think are particularly useful. These are all "old-fashion" coding resources; nothing here includes vibe coding. I believe we first need to understand what we are doing, and then do it faster, not the other way round.
 
 1. This textbook provides a gentle introduction to the beautiful world of python; it's a great starting point.
     - *["Learning Scientific Programming with Python"](https://www.cambridge.org/core/books/learning-scientific-programming-with-python/3D264483BC7B380A3059B3861C661237), C. Hill, Cambridge University Press, 2020. Supporting [code](https://scipython.com/).*
 
-2. This one is more advanced. It's ideal for sharpening your existing Python skills and go the extra mile. Instead of keep on coding the same way, as some point you'll need to do it better. It's one of my go-to references when looking for a specific package/topic/task.
+2. This one is more advanced. It's ideal for sharpening your existing Python skills and go the extra mile. Instead of keep on coding the same way, as some point you'll need to do it better. 
     - *["Scientific Computing with Python: High-performance scientific computing with NumPy, SciPy, and pandas"](https://www.packtpub.com/product/scientific-computing-with-python-second-edition/9781838822323), C. Fuhrer, O. Verdier, J. E., Packt Publishing, 2021. Supporting [code](https://github.com/PacktPublishing/Scientific-Computing-with-Python-Second-Edition).*
 
 3. Perhaps a bit outdated, but the really nice thing about this textbook is that has a bit of everything you might need for science, not just python. Things like command line operations, data visualization, regular expressions, version control, debugging, latex, etc. This book is a perfect companion when starting your PhD.
     - *["Effective Computation in Physics"](https://www.oreilly.com/library/view/effective-computation-in/9781491901564/), A. Scopatz, K. D. Huff, O'Reilly Media, 2015.*
 
-These are all "old-fashion" coding resources, nothign here includes vibe coding. I believe we first need to understand what we are doing, and then do it faster, not the other way round.
 
 ### Classes
 
@@ -65,18 +77,17 @@ For students at Milano-Bicocca, recordings are available at [elearning.unimib.it
 
 ### Schedule
 
-Here is the class schedule. There are 10 slots here, but we'll only need 8 of them. I anticipate I might need to skip one class in the first week because of some student graduations. 
+Here is the class schedule. There are 9 slots here, but we'll only need 8 of them. 
 
 <!-- CALENDAR:START -->
 1. **2026, Nov 24, 10:30am - 12:30pm**. U1-Lab111.
-2. **2026, Nov 25, 10:30am - 12:30pm**. U1-Lab111.
+2. **2026, Nov 25, 11:30am - 01:30pm**. U3-Lab311.
 3. **2026, Nov 26, 10:30am - 12:30pm**. U6-32.
 4. **2026, Nov 27, 10:30am - 12:30pm**. U1-12.
 5. **2026, Nov 30, 10:30am - 12:30pm**. U2-03.
 6. **2026, Dec 01, 10:30am - 12:30pm**. U6-37.
 7. **2026, Dec 02, 10:30am - 12:30pm**. U3-06.
 8. **2026, Dec 03, 10:30am - 12:30pm**. U9-15.
-9. **2026, Dec 04, 10:30am - 12:30pm**. U3-Lab311.
 <!-- CALENDAR:END -->
 
 [Here is a Google calendar](https://calendar.google.com/calendar/embed?src=1c512861d9ca4686edd8ffdf6bece495b11a4a764ed045b1f809c9ef0f1903f5%40group.calendar.google.com&ctz=Europe%2FRome) with these dates, which you can import into your own calendar.
