@@ -1,0 +1,8 @@
+name: ContainName in README #name of the action
+on: [push, pull_request] #I want check of my name every push and pull request
+jobs: #what to do
+  Explore-GitHub-Actions: #just a name
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: grep -F "Perego Alessia" README.md
